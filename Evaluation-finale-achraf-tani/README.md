@@ -6,8 +6,7 @@
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-VectorDB-purple)
 ![Licence](https://img.shields.io/badge/Licence-MIT-yellow)
 
-> **Assistant intelligent de recherche documentaire basé sur LangGraph, ChromaDB, Ollama et Hugging Face Embeddings.**
-
+> **Assistant intelligent de recherche documentaire dans le domaine de l'informatique, basé sur LangGraph, ChromaDB, Ollama et Hugging Face Embeddings.**
 ---
 
 # Présentation
