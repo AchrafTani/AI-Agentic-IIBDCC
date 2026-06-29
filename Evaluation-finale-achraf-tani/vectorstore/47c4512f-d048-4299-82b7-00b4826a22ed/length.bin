@@ -1,0 +1,1 @@
+invalid type: string "# Workflow\n\nA LangGraph workflow consists of connected nodes.\n\nExample:\n\nSTART\n\nâ†“\n\nRetrieve Documents\n\nâ†“\n\nGenerate Answer\n\nâ†“\n\nSave Memory\n\nâ†“\n\nEND\n\nConditional edges allow dynamic execution depending on the current state.", expected f64o the prompt before generating the final answer.\n\nAdvantages:\n\n- More accurate answers)
