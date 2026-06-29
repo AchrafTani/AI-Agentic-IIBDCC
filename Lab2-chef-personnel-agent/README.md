@@ -61,9 +61,9 @@ lab2-chef-personnel-agent/
 ## 1. Cloner le projet
 
 ```bash
-git clone https://github.com/achraftani/lab2-chef-personnel-agent.git
+git clone https://github.com/AchrafTani/AI-Agentic-IIBDCC.git
 
-cd chef-personnel-agent
+cd AI-Agentic-IIBDCC/Lab2-chef-personnel-agent
 ```
 
 ---
