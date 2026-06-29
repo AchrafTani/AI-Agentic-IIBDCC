@@ -1,4 +1,4 @@
-# 🤖 Expert IA RAG
+# Expert IA RAG
 
 ![Python](https://img.shields.io/badge/Python-3.13-blue)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1.2-green)
@@ -10,7 +10,7 @@
 
 ---
 
-# 📖 Présentation
+# Présentation
 
 **Expert IA RAG** est un assistant conversationnel développé dans le cadre du module **Agentic AI** du Master **Ingénierie Informatique, Big Data et Cloud Computing (IIBDCC)** à l'ENSET Mohammedia.
 
@@ -18,7 +18,7 @@ Le projet implémente une architecture **Agentic Retrieval-Augmented Generation 
 
 ---
 
-# 🎯 Objectif
+# Objectif
 
 L'objectif de ce projet est de développer un assistant intelligent capable de :
 
@@ -32,7 +32,7 @@ L'objectif de ce projet est de développer un assistant intelligent capable de :
 
 ---
 
-# 🚀 Fonctionnalités
+# Fonctionnalités
 
 * ✅ Architecture Agentic RAG avec LangGraph
 * ✅ Routage intelligent des questions
@@ -45,7 +45,7 @@ L'objectif de ce projet est de développer un assistant intelligent capable de :
 
 ---
 
-# 🏗️ Architecture de l'agent
+# Architecture de l'agent
 
 Le workflow de l'application suit les étapes suivantes :
 
@@ -59,7 +59,7 @@ Le workflow de l'application suit les étapes suivantes :
 
 ---
 
-# 📸 Démonstration
+# Démonstration
 
 ## Recherche documentaire (RAG)
 
@@ -77,7 +77,7 @@ Lorsque la base documentaire ne contient pas suffisamment d'informations, l'assi
 
 ---
 
-# 🏗️ Workflow LangGraph
+# Workflow LangGraph
 
 Le schéma suivant illustre l'architecture complète de l'agent.
 
@@ -111,7 +111,7 @@ Evaluation-finale-achraf-tani/
 
 ---
 
-# ⚙️ Installation
+# Installation
 
 ## 1. Cloner le dépôt
 
@@ -160,7 +160,7 @@ ollama pull llama3.2
 
 ---
 
-# ▶️ Exécution
+# Exécution
 
 Lancer l'application :
 
@@ -170,7 +170,7 @@ python main.py
 
 ---
 
-# 💬 Exemple d'utilisation
+# Exemple d'utilisation
 
 ```text
 Question :
@@ -184,7 +184,7 @@ particularly for tasks requiring multiple reasoning steps.
 
 ---
 
-# 🛠️ Technologies utilisées
+# Technologies utilisées
 
 * Python
 * LangGraph
@@ -196,7 +196,7 @@ particularly for tasks requiring multiple reasoning steps.
 
 ---
 
-# 👨‍💻 Auteur
+# Auteur
 
 **Achraf Tani**
 
